@@ -1,5 +1,5 @@
 const loadNavbar = () => {
-    fetch('../navbar.html')
+    fetch('navbar.html')
     .then(response => response.text())
     .then(data => 
         document.getElementById('navbar-mainpage').innerHTML = data
@@ -7,7 +7,7 @@ const loadNavbar = () => {
 }
 
 const loadCarousel = () => {
-    fetch('../carousel.html')
+    fetch('carousel.html')
     .then(response => response.text())
     .then(data => 
         document.getElementById('carousel-mainpage').innerHTML = data
@@ -15,7 +15,7 @@ const loadCarousel = () => {
 }
 
 const loadMinicards = () => {
-    fetch('../minicard.html')
+    fetch('minicard.html')
     .then(response => response.text())
     .then(data =>{
         let allMinicards = '';
@@ -27,7 +27,7 @@ const loadMinicards = () => {
 }
 
 const loadBigcards = () => {
-    fetch('../bigcard.html')
+    fetch('bigcard.html')
     .then(response => response.text())
     .then(data =>{
         let allBigcards = '';
